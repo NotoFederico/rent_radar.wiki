@@ -1,6 +1,6 @@
 # 🛠️ Technology Stack
 
-MeliCasa relies on a modern, modular architecture utilizing the following technologies:
+Rent Radar relies on a modern, modular architecture utilizing the following technologies:
 
 | Component | Technology | Description |
 | :--- | :--- | :--- |
