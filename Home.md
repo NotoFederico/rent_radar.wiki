@@ -2,7 +2,7 @@
 
 **Rent Radar** is an automated property tracking system that monitors MercadoLibre real estate listings in real-time. It detects new opportunities and sends instant notifications via Telegram.
 
-![System Architecture](https://github.com/user-attachments/assets/b677a73e-4cdf-4032-9a08-f8ba877b6daf)
+![System Architecture](https://github.com/user-attachments/assets/5474d24a-e16d-4d3d-b3b0-fff2c9f15739)
 
 *Figure 1: High-level system architecture showing the data flow from scraping to notification.*
 
